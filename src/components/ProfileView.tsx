@@ -1,4 +1,5 @@
 import { useRef, useState, type FormEvent } from 'react';
+import { apiUrl } from '../lib/api-url';
 import {
   EmailAuthProvider,
   linkWithPhoneNumber,
@@ -798,7 +799,7 @@ export function ProfileView({
                   className="w-16 h-16 rounded-lg bg-white dark:bg-[#221931] border border-[#EAE3F3] dark:border-[#2F2442] p-1 shrink-0 cursor-pointer"
                 >
                   <img
-                    src={product.cachedImagePath}
+                    src={apiUrl(product.cachedImagePath)}
                     alt={product.name}
                     className="w-full h-full object-contain"
                   />

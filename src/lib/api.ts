@@ -1,4 +1,5 @@
 import { getFreshIdToken } from './firebase';
+import { apiUrl } from './api-url';
 import type {
   CartLineInput,
   CatalogProduct,
@@ -28,7 +29,7 @@ async function apiFetch<T>(
     throw new Error('Sign in to your SHOPORA account to continue.');
   }
 
-  const res = await fetch(path, { ...options, headers });
+  const res = await fetch(apiUrl(path), { ...options, headers });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
     const err = new Error(data?.error || `Request failed (${res.status})`) as Error & {

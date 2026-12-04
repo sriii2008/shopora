@@ -19,6 +19,7 @@ import {
   type ReviewAggregate,
   type ShoporaDepartment
 } from '../types';
+import { apiUrl } from '../lib/api-url';
 
 interface HomeViewProps {
   products: CatalogProduct[];
@@ -161,7 +162,7 @@ export function HomeView({
             >
               <span className="w-8 h-8 rounded-lg bg-[#FAF8FC] dark:bg-[#261D36] overflow-hidden shrink-0 border border-[#EAE3F3] dark:border-[#2F2442]">
                 <img
-                  src={meta.image}
+                  src={apiUrl(meta.image)}
                   alt=""
                   className="w-full h-full object-cover"
                 />
@@ -209,7 +210,7 @@ export function HomeView({
 
           <div className="h-28 sm:h-36 md:h-48 bg-[#EAE6EE] dark:bg-[#221931] border-t md:border-t-0 md:border-l border-[#EAE3F3] dark:border-[#2F2442] overflow-hidden">
             <img
-              src="/catalog-images/sony-wh1000xm3_0.jpg"
+              src={apiUrl('/catalog-images/sony-wh1000xm3_0.jpg')}
               alt="Sony WH-1000XM3 Wireless Headphones"
               className="h-full w-full object-cover"
             />
@@ -268,7 +269,7 @@ export function HomeView({
                     className="w-full h-full block p-2.5 cursor-pointer"
                   >
                     <img
-                      src={product.cachedImagePath}
+                      src={apiUrl(product.cachedImagePath)}
                       alt={product.name}
                       loading="lazy"
                       className="w-full h-full object-contain rounded-lg transition-transform duration-200 group-hover:scale-[1.02]"

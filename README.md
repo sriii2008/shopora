@@ -36,6 +36,21 @@ Open `http://localhost:3000` in your browser.
 - `npm run test:backend` — Run backend domain, checkout, idempotency, and SQLite persistence tests (`tsx --test backend/domain.test.ts`)
 - `npm run import:catalog` — Re-download Wikimedia Commons catalog photos and rebuild `catalog/catalog.json` & `catalog/credits.json`
 
+## Android APK (Capacitor)
+
+The Android app uses package ID `com.shopora.app` and loads the production web build in its WebView. `.env.production` sets `VITE_API_BASE_URL` to the live Express service so API requests and catalog image paths resolve outside the local WebView.
+
+After installing Android Studio and its Android SDK:
+
+```powershell
+npm install
+npm run build
+npx cap sync android
+npx cap open android
+```
+
+Get the debug signing fingerprints with `Set-Location android; .\gradlew signingReport`. Register the Android app and fingerprints in Firebase, and authorize `localhost` under Authentication domains. Build a debug APK in Android Studio; it is written to `android\app\build\outputs\apk\debug\app-debug.apk`.
+
 ## Firebase Authentication Setup
 
 Client public configuration is read from `firebase-applet-config.json` (or `VITE_FIREBASE_*` environment variables). Server-side verification uses `firebase-admin/auth` (`verifyIdToken`).

@@ -7,6 +7,7 @@ import {
   type ConfirmationResult,
   type User
 } from 'firebase/auth';
+import { apiUrl } from './api-url';
 
 export interface FirebasePublicConfig {
   apiKey: string;
@@ -27,7 +28,7 @@ export async function initFirebaseAuth(): Promise<Auth | null> {
 
   initPromise = (async () => {
     try {
-      const res = await fetch('/api/firebase-public-config');
+      const res = await fetch(apiUrl('/api/firebase-public-config'));
       if (!res.ok) return null;
       const json = await res.json();
       if (!json?.configured || !json?.config?.apiKey) return null;

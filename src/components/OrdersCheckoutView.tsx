@@ -13,6 +13,7 @@ import {
   quoteOrder as quoteOrderApi,
   saveServerAddress
 } from '../lib/api';
+import { apiUrl } from '../lib/api-url';
 import {
   formatInrFromPaise,
   isGmailAddressClient,
@@ -286,7 +287,7 @@ export function OrdersCheckoutView({
                 >
                   <div className="flex items-center gap-3 min-w-0">
                     <img
-                      src={prod.cachedImagePath}
+                      src={apiUrl(prod.cachedImagePath)}
                       alt=""
                       className="w-12 h-12 rounded-lg object-contain bg-white dark:bg-[#221931] p-1 border border-[#EAE3F3] dark:border-[#2F2442] shrink-0"
                     />
@@ -645,7 +646,7 @@ export function OrdersCheckoutView({
                           >
                             <div className="flex items-center gap-3 min-w-0">
                               <img
-                                src={item.cachedImagePath}
+                                src={apiUrl(item.cachedImagePath)}
                                 alt=""
                                 className="w-11 h-11 rounded-lg object-contain bg-[#FAF8FC] dark:bg-[#261D36] p-1 border border-[#EAE3F3] dark:border-[#2F2442] shrink-0"
                               />

@@ -1,4 +1,5 @@
 import { Minus, Plus, ShoppingBag, Trash2, X } from 'lucide-react';
+import { apiUrl } from '../lib/api-url';
 import {
   formatInrFromPaise,
   type CartLineInput,
@@ -120,7 +121,7 @@ export function BagDrawer({
                     className="w-20 h-20 rounded-xl bg-white dark:bg-[#221931] border border-[#EAE3F3] dark:border-[#2F2442] shrink-0 overflow-hidden p-1.5"
                   >
                     <img
-                      src={product.cachedImagePath}
+                      src={apiUrl(product.cachedImagePath)}
                       alt={product.name}
                       className="w-full h-full object-contain"
                     />

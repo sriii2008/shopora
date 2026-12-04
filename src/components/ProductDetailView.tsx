@@ -14,6 +14,7 @@ import {
   fetchProductDetail,
   submitProductReview
 } from '../lib/api';
+import { apiUrl } from '../lib/api-url';
 import {
   formatInrFromPaise,
   type CatalogProduct,
@@ -199,7 +200,7 @@ export function ProductDetailView({
         <div className="lg:col-span-7 space-y-3">
           <div className="aspect-[4/3] rounded-2xl bg-[#FFFFFF] dark:bg-[#221931] border border-[#EAE3F3] dark:border-[#2F2442] p-4 flex items-center justify-center overflow-hidden">
             <img
-              src={activeImage}
+              src={apiUrl(activeImage)}
               alt={product.name}
               className="w-full h-full object-contain rounded-xl"
             />
@@ -219,7 +220,7 @@ export function ProductDetailView({
                       : 'border-[#EAE3F3] dark:border-[#2F2442]'
                   }`}
                 >
-                  <img src={src} alt="" className="w-full h-full object-contain" />
+                  <img src={apiUrl(src)} alt="" className="w-full h-full object-contain" />
                 </button>
               ))}
             </div>
