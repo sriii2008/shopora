@@ -1,0 +1,132 @@
+{
+  "entities": {
+    "CatalogProduct": {
+      "title": "CatalogProduct",
+      "description": "Publicly readable verified retail product record with server-owned INR price in integer paise and stock count.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sku": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "brand": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "variant": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "category": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "pricePaise": { "type": "integer" },
+        "stock": { "type": "integer" },
+        "imageUrl": { "type": "string", "minLength": 8, "maxLength": 500 }
+      },
+      "required": ["id", "sku", "name", "brand", "variant", "category", "pricePaise", "stock", "imageUrl"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Per-user SHOPORA profile settings (display name, appearance preference, default address ID). Never stores client-editable verification flags.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "appearanceMode": { "type": "string", "enum": ["light", "dark", "system"], "maxLength": 12 },
+        "defaultAddressId": { "type": "string", "maxLength": 128 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "appearanceMode", "updatedAt"]
+    },
+    "CartItem": {
+      "title": "CartItem",
+      "description": "Per-user cart line item referencing a catalog product SKU and quantity.",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "quantity": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productId", "quantity", "updatedAt"]
+    },
+    "WishlistItem": {
+      "title": "WishlistItem",
+      "description": "Per-user saved wishlist product reference.",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "addedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productId", "addedAt"]
+    },
+    "DeliveryAddress": {
+      "title": "DeliveryAddress",
+      "description": "Per-user Indian delivery address with 6-digit PIN code validation.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "recipientName": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "houseAndStreet": { "type": "string", "minLength": 3, "maxLength": 160 },
+        "locality": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "city": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "state": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "pinCode": { "type": "string", "minLength": 6, "maxLength": 6, "pattern": "^[1-9][0-9]{5}$" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "uid", "recipientName", "houseAndStreet", "locality", "city", "state", "pinCode", "updatedAt"]
+    },
+    "OrderReceipt": {
+      "title": "OrderReceipt",
+      "description": "Server-generated immutable simulated order receipt snapshot.",
+      "type": "object",
+      "properties": {
+        "orderId": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "subtotalPaise": { "type": "integer" },
+        "deliveryFeePaise": { "type": "integer" },
+        "totalPaise": { "type": "integer" },
+        "status": { "type": "string", "maxLength": 40 },
+        "isSimulated": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderId", "userId", "subtotalPaise", "deliveryFeePaise", "totalPaise", "status", "isSimulated", "createdAt"]
+    },
+    "ProductReview": {
+      "title": "ProductReview",
+      "description": "Server-verified public product review without PII (no email, phone, or delivery address).",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "rating": { "type": "integer" },
+        "comment": { "type": "string", "minLength": 1, "maxLength": 1000 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productId", "userId", "displayName", "rating", "comment", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/catalog/{productId}": {
+      "schema": { "$ref": "#/entities/CatalogProduct" },
+      "description": "Publicly readable verified product catalog; server-only writes."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private shopper profile owned strictly by userId."
+    },
+    "/users/{userId}/cart/{productId}": {
+      "schema": { "$ref": "#/entities/CartItem" },
+      "description": "Private shopper cart items owned strictly by userId."
+    },
+    "/users/{userId}/wishlist/{productId}": {
+      "schema": { "$ref": "#/entities/WishlistItem" },
+      "description": "Private shopper wishlist items owned strictly by userId."
+    },
+    "/users/{userId}/addresses/{addressId}": {
+      "schema": { "$ref": "#/entities/DeliveryAddress" },
+      "description": "Private shopper delivery addresses owned strictly by userId."
+    },
+    "/users/{userId}/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/OrderReceipt" },
+      "description": "Private simulated order receipts owned strictly by userId; server-only writes."
+    },
+    "/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/ProductReview" },
+      "description": "Publicly readable product reviews (PII-free); server-only writes after order eligibility check."
+    }
+  }
+}

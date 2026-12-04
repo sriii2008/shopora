@@ -1,0 +1,155 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Global Hardened Primitives ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    // --- Validation Blueprints ---
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'appearanceMode', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'displayName', 'appearanceMode', 'defaultAddressId', 'updatedAt']) &&
+        data.uid is string && data.uid == userId && data.uid == request.auth.uid &&
+        data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 60 &&
+        data.appearanceMode in ['light', 'dark', 'system'] &&
+        (!('defaultAddressId' in data) || (data.defaultAddressId is string && data.defaultAddressId.size() <= 128)) &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidCartItem(data, productId) {
+      return data.keys().hasAll(['productId', 'quantity', 'updatedAt']) &&
+        data.keys().hasOnly(['productId', 'quantity', 'updatedAt']) &&
+        data.productId is string && data.productId == productId && isValidId(data.productId) &&
+        data.quantity is int && data.quantity >= 1 && data.quantity <= 50 &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidWishlistItem(data, productId) {
+      return data.keys().hasAll(['productId', 'addedAt']) &&
+        data.keys().hasOnly(['productId', 'addedAt']) &&
+        data.productId is string && data.productId == productId && isValidId(data.productId) &&
+        data.addedAt is timestamp;
+    }
+
+    function isValidDeliveryAddress(data, userId, addressId) {
+      return data.keys().hasAll([
+          'id', 'uid', 'recipientName', 'houseAndStreet',
+          'locality', 'city', 'state', 'pinCode', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'uid', 'recipientName', 'houseAndStreet',
+          'locality', 'city', 'state', 'pinCode', 'updatedAt'
+        ]) &&
+        data.id is string && data.id == addressId && isValidId(data.id) &&
+        data.uid is string && data.uid == userId && data.uid == request.auth.uid &&
+        data.recipientName is string && data.recipientName.size() >= 2 && data.recipientName.size() <= 80 &&
+        data.houseAndStreet is string && data.houseAndStreet.size() >= 3 && data.houseAndStreet.size() <= 160 &&
+        data.locality is string && data.locality.size() >= 2 && data.locality.size() <= 100 &&
+        data.city is string && data.city.size() >= 2 && data.city.size() <= 80 &&
+        data.state is string && data.state.size() >= 2 && data.state.size() <= 80 &&
+        data.pinCode is string && data.pinCode.size() == 6 && data.pinCode.matches('^[1-9][0-9]{5}$') &&
+        data.updatedAt is timestamp;
+    }
+
+    // --- Public Read-Only Catalog (Server-Managed) ---
+    match /catalog/{productId} {
+      allow get: if isValidId(productId);
+      allow list: if true;
+      allow create, update, delete: if false;
+    }
+
+    // --- Public Read-Only Reviews (PII-Free, Server-Verified Eligibility) ---
+    match /reviews/{reviewId} {
+      allow get: if isValidId(reviewId);
+      allow list: if true;
+      allow create, update, delete: if false;
+    }
+
+    // --- Private Per-User Data ---
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId) && isOwner(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) && isOwner(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().uid == existing().uid &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'appearanceMode', 'defaultAddressId', 'updatedAt']);
+      allow delete: if false;
+
+      match /cart/{productId} {
+        allow get: if isValidId(userId) && isValidId(productId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId);
+        allow create: if isValidId(userId) && isValidId(productId) && isOwner(userId) &&
+          isValidCartItem(incoming(), productId) &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(productId) && isOwner(userId) &&
+          isValidCartItem(incoming(), productId) &&
+          incoming().productId == existing().productId &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['quantity', 'updatedAt']);
+        allow delete: if isValidId(userId) && isValidId(productId) && isOwner(userId);
+      }
+
+      match /wishlist/{productId} {
+        allow get: if isValidId(userId) && isValidId(productId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId);
+        allow create: if isValidId(userId) && isValidId(productId) && isOwner(userId) &&
+          isValidWishlistItem(incoming(), productId) &&
+          incoming().addedAt == request.time;
+        allow update: if false;
+        allow delete: if isValidId(userId) && isValidId(productId) && isOwner(userId);
+      }
+
+      match /addresses/{addressId} {
+        allow get: if isValidId(userId) && isValidId(addressId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId);
+        allow create: if isValidId(userId) && isValidId(addressId) && isOwner(userId) &&
+          isValidDeliveryAddress(incoming(), userId, addressId) &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(addressId) && isOwner(userId) &&
+          isValidDeliveryAddress(incoming(), userId, addressId) &&
+          incoming().id == existing().id &&
+          incoming().uid == existing().uid &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'recipientName', 'houseAndStreet', 'locality', 'city', 'state', 'pinCode', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(addressId) && isOwner(userId);
+      }
+
+      // Server-owned immutable order receipts
+      match /orders/{orderId} {
+        allow get: if isValidId(userId) && isValidId(orderId) && isOwner(userId);
+        allow list: if isValidId(userId) && isOwner(userId);
+        allow create, update, delete: if false;
+      }
+    }
+  }
+}

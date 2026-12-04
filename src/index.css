@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF8FC;
+    color: #191124;
+  }
+
+  html.dark {
+    background-color: #120D1A;
+    color: #F5EFFB;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #FAF8FC;
+    color: #191124;
+    overflow-x: hidden;
+  }
+
+  html.dark body {
+    background-color: #120D1A;
+    color: #F5EFFB;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly for horizontal department rail */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SHOPORA",
+  "description": "SHOPORA — Mobile-first Indian retail storefront for electronics, fashion, bags, home living, and sports gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

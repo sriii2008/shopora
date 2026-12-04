@@ -1,0 +1,237 @@
+{
+  "generatedAt": "2026-12-03T15:53:51.887Z",
+  "note": "All product photographs downloaded locally from verified Wikimedia Commons open-license file pages.",
+  "credits": [
+    {
+      "productId": "sony-wh1000xm3",
+      "productName": "Sony WH-1000XM3 Wireless Headphones",
+      "category": "Electronics",
+      "localPath": "/catalog-images/sony-wh1000xm3_0.jpg",
+      "commonsFileTitle": "File:Sony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.3.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ASony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.3.jpg",
+      "artist": "www.digitalpush.net",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "productId": "converse-chuck-taylor",
+      "productName": "Converse Chuck Taylor All Star",
+      "category": "Fashion",
+      "localPath": "/catalog-images/converse-chuck-taylor_0.jpg",
+      "commonsFileTitle": "File:Converse Chuck Taylor All-Stars (51091002425).jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AConverse_Chuck_Taylor_All-Stars_(51091002425).jpg",
+      "artist": "Nicolas Buffler from Guilherand Granges, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "productId": "sandqvist-canvas-backpack",
+      "productName": "Sandqvist Waxed Canvas Rucksack",
+      "category": "Bags & Accessories",
+      "localPath": "/catalog-images/sandqvist-canvas-backpack_0.jpg",
+      "commonsFileTitle": "File:Trendy Backpack (Unsplash).jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ATrendy_Backpack_(Unsplash).jpg",
+      "artist": "Crew crew",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "productId": "anglepoise-1208-lamp",
+      "productName": "Anglepoise Model 1208 Desk Lamp",
+      "category": "Home & Living",
+      "localPath": "/catalog-images/anglepoise-1208-lamp_0.jpg",
+      "commonsFileTitle": "File:Anglepoise lamp, model 1208.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AAnglepoise_lamp%2C_model_1208.jpg",
+      "artist": "Upphovsperson okänd",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "productId": "adidas-brazuca-football",
+      "productName": "Adidas Brazuca Match Football",
+      "category": "Sports & Fitness",
+      "localPath": "/catalog-images/adidas-brazuca-football_0.jpg",
+      "commonsFileTitle": "File:Adidas brazuca.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AAdidas_brazuca.jpg",
+      "artist": "Robo Michalec",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "productId": "casio-f91w-watch",
+      "productName": "Casio F-91W Digital Wristwatch",
+      "category": "Bags & Accessories",
+      "localPath": "/catalog-images/casio-f91w-watch_0.jpg",
+      "commonsFileTitle": "File:Casio F-91W watch (2023) (front closeup - time) (minor retouch).jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ACasio_F-91W_watch_(2023)_(front_closeup_-_time)_(minor_retouch).jpg",
+      "artist": "Multicherry",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "productId": "logitech-mx-master-3s",
+      "productName": "Logitech MX Master 3S Wireless Mouse",
+      "category": "Electronics",
+      "localPath": "/catalog-images/logitech-mx-master-3s_0.jpg",
+      "commonsFileTitle": "File:Logitech MX Master 3S HS03.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ALogitech_MX_Master_3S_HS03.jpg",
+      "artist": "Hayden Schiff",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "productId": "keychron-k8-keyboard",
+      "productName": "Keychron K8 Wireless Mechanical Keyboard",
+      "category": "Electronics",
+      "localPath": "/catalog-images/keychron-k8-keyboard_0.jpg",
+      "commonsFileTitle": "File:Keychron K8 Non-Backlight Wireless Mechanical Keyboard - 52772912798.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AKeychron_K8_Non-Backlight_Wireless_Mechanical_Keyboard_-_52772912798.jpg",
+      "artist": "Triple-green",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "productId": "sennheiser-hd650",
+      "productName": "Sennheiser HD 650 Open-Back Headphones",
+      "category": "Electronics",
+      "localPath": "/catalog-images/sennheiser-hd650_0.jpg",
+      "commonsFileTitle": "File:Sennheiser HD650 headphones.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ASennheiser_HD650_headphones.jpg",
+      "artist": "Lucasbosch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "productId": "google-pixel-8",
+      "productName": "Google Pixel 8 5G Smartphone",
+      "category": "Electronics",
+      "localPath": "/catalog-images/google-pixel-8_0.jpg",
+      "commonsFileTitle": "File:Google Pixel 8 Rose rear.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AGoogle_Pixel_8_Rose_rear.jpg",
+      "artist": "IXTA9839",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "productId": "adidas-stan-smith",
+      "productName": "Adidas Stan Smith Leather Sneakers",
+      "category": "Fashion",
+      "localPath": "/catalog-images/adidas-stan-smith_0.jpg",
+      "commonsFileTitle": "File:Adidas Stan Smith wht-blk.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AAdidas_Stan_Smith_wht-blk.jpg",
+      "artist": "Blunt.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "productId": "classic-denim-jacket",
+      "productName": "Classic Indigo Trucker Denim Jacket",
+      "category": "Fashion",
+      "localPath": "/catalog-images/classic-denim-jacket_0.jpg",
+      "commonsFileTitle": "File:Jean jacket.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AJean_jacket.jpg",
+      "artist": "NikosLikomitros",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "productId": "classic-cotton-crew-tee",
+      "productName": "Classic Printed Cotton Crew T-Shirt",
+      "category": "Fashion",
+      "localPath": "/catalog-images/classic-cotton-crew-tee_0.jpg",
+      "commonsFileTitle": "File:T-Shirt Wikipedia white.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AT-Shirt_Wikipedia_white.jpg",
+      "artist": "Wikimedia Deutschland",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "productId": "bifold-leather-wallet",
+      "productName": "Handcrafted Bi-Fold Leather Wallet",
+      "category": "Bags & Accessories",
+      "localPath": "/catalog-images/bifold-leather-wallet_0.jpg",
+      "commonsFileTitle": "File:Leather bi-fold wallet by Eugene Pik (2021) 04.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ALeather_bi-fold_wallet_by_Eugene_Pik_(2021)_04.jpg",
+      "artist": "Eugenepik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "productId": "wm-mills-canvas-tote",
+      "productName": "Wm. J. Mills Heavy Canvas Boat Tote",
+      "category": "Bags & Accessories",
+      "localPath": "/catalog-images/wm-mills-canvas-tote_0.jpg",
+      "commonsFileTitle": "File:Canvas two-tone tote Navy and Natural7 (9038437258).jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ACanvas_two-tone_tote_Navy_and_Natural7_(9038437258).jpg",
+      "artist": "Tom Beatty",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "productId": "braun-desk-clock",
+      "productName": "Braun Digital Travel Alarm Clock",
+      "category": "Home & Living",
+      "localPath": "/catalog-images/braun-desk-clock_0.jpg",
+      "commonsFileTitle": "File:Braun Funkwecker.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ABraun_Funkwecker.jpg",
+      "artist": "joho345",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "productId": "orgel-table-lamp",
+      "productName": "ORGEL Textured Paper Table Lamp",
+      "category": "Home & Living",
+      "localPath": "/catalog-images/orgel-table-lamp_0.jpg",
+      "commonsFileTitle": "File:ORGEL table lamp.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AORGEL_table_lamp.jpg",
+      "artist": "Zeitlupe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "productId": "hornsea-ceramic-set",
+      "productName": "Hornsea Heirloom Ceramic Pot & Mug Set",
+      "category": "Home & Living",
+      "localPath": "/catalog-images/hornsea-ceramic-set_0.jpg",
+      "commonsFileTitle": "File:Heirloom range coffee pot and mug, V&A London.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3AHeirloom_range_coffee_pot_and_mug%2C_V%26A_London.jpg",
+      "artist": "14GTR",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "productId": "rco-badminton-racket",
+      "productName": "RCO Sport NB03 Badminton Racket Set",
+      "category": "Sports & Fitness",
+      "localPath": "/catalog-images/rco-badminton-racket_0.jpg",
+      "commonsFileTitle": "File:Rachetă de badminton şi fluturaş.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ARachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
+      "artist": "Vladimir Maftei, http://www.enciclopedie.info/",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "productId": "cotton-yoga-mat",
+      "productName": "Woven Cotton & Grip Yoga Mat",
+      "category": "Sports & Fitness",
+      "localPath": "/catalog-images/cotton-yoga-mat_0.png",
+      "commonsFileTitle": "File:Cotton Yoga Mats.png",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ACotton_Yoga_Mats.png",
+      "artist": "Sha89sha",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "productId": "spalding-basketball",
+      "productName": "Spalding Official Street Basketball",
+      "category": "Sports & Fitness",
+      "localPath": "/catalog-images/spalding-basketball_0.jpg",
+      "commonsFileTitle": "File:Spalding basketball.jpg",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File%3ASpalding_basketball.jpg",
+      "artist": "Hatmatbbat10",
+      "license": "Public domain",
+      "licenseUrl": ""
+    }
+  ]
+}

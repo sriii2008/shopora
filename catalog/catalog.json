@@ -1,0 +1,1015 @@
+{
+  "version": "2.0.0",
+  "generatedAt": "2026-12-03T15:53:51.887Z",
+  "currency": "INR",
+  "departments": [
+    "Electronics",
+    "Fashion",
+    "Bags & Accessories",
+    "Home & Living",
+    "Sports & Fitness"
+  ],
+  "products": [
+    {
+      "id": "sony-wh1000xm3",
+      "sku": "SHP-EL-101",
+      "name": "Sony WH-1000XM3 Wireless Headphones",
+      "brand": "Sony",
+      "variant": "Black · Over-Ear ANC",
+      "category": "Electronics",
+      "pricePaise": 1499000,
+      "priceDisplayInr": 14990,
+      "stock": 14,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ASony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.3.jpg",
+      "cachedImagePath": "/catalog-images/sony-wh1000xm3_0.jpg",
+      "androidAssetPath": "catalog/sony-wh1000xm3_0.jpg",
+      "additionalImages": [
+        {
+          "remoteUrl": "https://commons.wikimedia.org/wiki/File%3ASony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.2.jpg",
+          "backendPath": "/catalog-images/sony-wh1000xm3_1.jpg",
+          "androidAssetPath": "catalog/sony-wh1000xm3_1.jpg"
+        },
+        {
+          "remoteUrl": "https://commons.wikimedia.org/wiki/File%3ASony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.5.jpg",
+          "backendPath": "/catalog-images/sony-wh1000xm3_2.jpg",
+          "androidAssetPath": "catalog/sony-wh1000xm3_2.jpg"
+        }
+      ],
+      "description": "Over-ear wireless headphones featuring digital active noise cancellation, plush acoustic earcups, and USB-C quick charging for daily commuting and studio focus.",
+      "specs": [
+        {
+          "label": "Driver Type",
+          "value": "40 mm dome dynamic"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Bluetooth & 3.5 mm cable"
+        },
+        {
+          "label": "Charging Port",
+          "value": "USB Type-C"
+        },
+        {
+          "label": "Form Factor",
+          "value": "Foldable over-ear"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ASony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.3.jpg",
+        "reuseTerms": "CC BY 4.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: www.digitalpush.net (CC BY 4.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "converse-chuck-taylor",
+      "sku": "SHP-FA-201",
+      "name": "Converse Chuck Taylor All Star",
+      "brand": "Converse",
+      "variant": "High-Top · Classic Canvas",
+      "category": "Fashion",
+      "pricePaise": 349900,
+      "priceDisplayInr": 3499,
+      "stock": 22,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AConverse_Chuck_Taylor_All-Stars_(51091002425).jpg",
+      "cachedImagePath": "/catalog-images/converse-chuck-taylor_0.jpg",
+      "androidAssetPath": "catalog/converse-chuck-taylor_0.jpg",
+      "additionalImages": [],
+      "description": "Timeless vulcanized rubber-sole canvas high-top sneakers built with breathable cotton uppers, metal eyelets, and iconic ankle patch styling.",
+      "specs": [
+        {
+          "label": "Upper Material",
+          "value": "Heavyweight woven canvas"
+        },
+        {
+          "label": "Outsole",
+          "value": "Vulcanized rubber"
+        },
+        {
+          "label": "Closure",
+          "value": "Lace-up with metal eyelets"
+        },
+        {
+          "label": "Profile",
+          "value": "High-top heritage silhouette"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AConverse_Chuck_Taylor_All-Stars_(51091002425).jpg",
+        "reuseTerms": "CC BY 2.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Nicolas Buffler from Guilherand Granges, France (CC BY 2.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "sandqvist-canvas-backpack",
+      "sku": "SHP-BA-301",
+      "name": "Sandqvist Waxed Canvas Rucksack",
+      "brand": "Sandqvist",
+      "variant": "Ochre Brown · Leather Buckle Flap",
+      "category": "Bags & Accessories",
+      "pricePaise": 649900,
+      "priceDisplayInr": 6499,
+      "stock": 11,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ATrendy_Backpack_(Unsplash).jpg",
+      "cachedImagePath": "/catalog-images/sandqvist-canvas-backpack_0.jpg",
+      "androidAssetPath": "catalog/sandqvist-canvas-backpack_0.jpg",
+      "additionalImages": [],
+      "description": "Structured waxed-canvas everyday rucksack detailed with full-grain leather buckle straps, top flap closure, and padded interior sleeve for work commutes.",
+      "specs": [
+        {
+          "label": "Outer Shell",
+          "value": "Heavyweight waxed cotton canvas"
+        },
+        {
+          "label": "Trim",
+          "value": "Vegetable-tanned leather straps"
+        },
+        {
+          "label": "Closure",
+          "value": "Dual metal buckle flap & drawstring"
+        },
+        {
+          "label": "Carry",
+          "value": "Adjustable padded shoulder straps"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ATrendy_Backpack_(Unsplash).jpg",
+        "reuseTerms": "CC0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Crew crew (CC0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "anglepoise-1208-lamp",
+      "sku": "SHP-HL-401",
+      "name": "Anglepoise Model 1208 Desk Lamp",
+      "brand": "Anglepoise",
+      "variant": "Brushed Chrome · Studio Arm",
+      "category": "Home & Living",
+      "pricePaise": 899000,
+      "priceDisplayInr": 8990,
+      "stock": 9,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AAnglepoise_lamp%2C_model_1208.jpg",
+      "cachedImagePath": "/catalog-images/anglepoise-1208-lamp_0.jpg",
+      "androidAssetPath": "catalog/anglepoise-1208-lamp_0.jpg",
+      "additionalImages": [],
+      "description": "Precision-balanced articulated task lamp featuring constant-tension springs, directional spun-metal shade, and weighted desk base for focused workspace lighting.",
+      "specs": [
+        {
+          "label": "Mechanism",
+          "value": "Constant-tension spring arm"
+        },
+        {
+          "label": "Material",
+          "value": "Brushed steel & cast weighted base"
+        },
+        {
+          "label": "Mounting",
+          "value": "Freestanding desk base"
+        },
+        {
+          "label": "Adjustability",
+          "value": "360° rotating shade & dual joints"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AAnglepoise_lamp%2C_model_1208.jpg",
+        "reuseTerms": "CC BY-SA 4.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Upphovsperson okänd (CC BY-SA 4.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "adidas-brazuca-football",
+      "sku": "SHP-SF-501",
+      "name": "Adidas Brazuca Match Football",
+      "brand": "Adidas",
+      "variant": "Size 5 · White / Multicolour Panels",
+      "category": "Sports & Fitness",
+      "pricePaise": 189900,
+      "priceDisplayInr": 1899,
+      "stock": 25,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AAdidas_brazuca.jpg",
+      "cachedImagePath": "/catalog-images/adidas-brazuca-football_0.jpg",
+      "androidAssetPath": "catalog/adidas-brazuca-football_0.jpg",
+      "additionalImages": [],
+      "description": "Full-size 5 outdoor match and training football constructed with six-panel thermally bonded polyurethane casing for stable flight and responsive touch.",
+      "specs": [
+        {
+          "label": "Size",
+          "value": "Official Size 5"
+        },
+        {
+          "label": "Surface",
+          "value": "Textured PU outer shell"
+        },
+        {
+          "label": "Bladder",
+          "value": "Butyl air retention"
+        },
+        {
+          "label": "Recommended Play",
+          "value": "Natural grass & artificial turf"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AAdidas_brazuca.jpg",
+        "reuseTerms": "CC0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Robo Michalec (CC0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "casio-f91w-watch",
+      "sku": "SHP-BA-302",
+      "name": "Casio F-91W Digital Wristwatch",
+      "brand": "Casio",
+      "variant": "Classic Black Resin",
+      "category": "Bags & Accessories",
+      "pricePaise": 119500,
+      "priceDisplayInr": 1195,
+      "stock": 30,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ACasio_F-91W_watch_(2023)_(front_closeup_-_time)_(minor_retouch).jpg",
+      "cachedImagePath": "/catalog-images/casio-f91w-watch_0.jpg",
+      "androidAssetPath": "catalog/casio-f91w-watch_0.jpg",
+      "additionalImages": [],
+      "description": "Iconic slim digital quartz wristwatch with LED micro-light, 1/100-second stopwatch, daily alarm, and lightweight black resin strap.",
+      "specs": [
+        {
+          "label": "Movement",
+          "value": "Digital quartz"
+        },
+        {
+          "label": "Case & Strap",
+          "value": "Matte black resin"
+        },
+        {
+          "label": "Functions",
+          "value": "Stopwatch, daily alarm, auto calendar"
+        },
+        {
+          "label": "Water Resistance",
+          "value": "Splash & rain resistant"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ACasio_F-91W_watch_(2023)_(front_closeup_-_time)_(minor_retouch).jpg",
+        "reuseTerms": "CC BY-SA 4.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Multicherry (CC BY-SA 4.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "logitech-mx-master-3s",
+      "sku": "SHP-EL-102",
+      "name": "Logitech MX Master 3S Wireless Mouse",
+      "brand": "Logitech",
+      "variant": "Graphite · USB-C",
+      "category": "Electronics",
+      "pricePaise": 899500,
+      "priceDisplayInr": 8995,
+      "stock": 16,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ALogitech_MX_Master_3S_HS03.jpg",
+      "cachedImagePath": "/catalog-images/logitech-mx-master-3s_0.jpg",
+      "androidAssetPath": "catalog/logitech-mx-master-3s_0.jpg",
+      "additionalImages": [
+        {
+          "remoteUrl": "https://commons.wikimedia.org/wiki/File%3ALogitech_MX_Master_3S_HS05.jpg",
+          "backendPath": "/catalog-images/logitech-mx-master-3s_1.jpg",
+          "androidAssetPath": "catalog/logitech-mx-master-3s_1.jpg"
+        }
+      ],
+      "description": "Ergonomic wireless productivity mouse featuring MagSpeed electromagnetic scroll wheel, quiet tactile clicks, thumb wheel, and multi-device switching.",
+      "specs": [
+        {
+          "label": "Sensor",
+          "value": "8000 DPI optical tracking"
+        },
+        {
+          "label": "Scroll Wheel",
+          "value": "MagSpeed electromagnetic + thumb wheel"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Bluetooth Low Energy & Logi Bolt"
+        },
+        {
+          "label": "Charging",
+          "value": "USB Type-C rechargeable"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ALogitech_MX_Master_3S_HS03.jpg",
+        "reuseTerms": "CC BY 4.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Hayden Schiff (CC BY 4.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "keychron-k8-keyboard",
+      "sku": "SHP-EL-103",
+      "name": "Keychron K8 Wireless Mechanical Keyboard",
+      "brand": "Keychron",
+      "variant": "Tenkeyless · Mac / Windows",
+      "category": "Electronics",
+      "pricePaise": 799900,
+      "priceDisplayInr": 7999,
+      "stock": 12,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AKeychron_K8_Non-Backlight_Wireless_Mechanical_Keyboard_-_52772912798.jpg",
+      "cachedImagePath": "/catalog-images/keychron-k8-keyboard_0.jpg",
+      "androidAssetPath": "catalog/keychron-k8-keyboard_0.jpg",
+      "additionalImages": [
+        {
+          "remoteUrl": "https://commons.wikimedia.org/wiki/File%3AKeychron_K8_Non-Backlight_Wireless_Mechanical_Keyboard_(closeup).jpg",
+          "backendPath": "/catalog-images/keychron-k8-keyboard_1.jpg",
+          "androidAssetPath": "catalog/keychron-k8-keyboard_1.jpg"
+        }
+      ],
+      "description": "Tenkeyless 87-key wireless mechanical keyboard with tactile switches, dual-mode Bluetooth and USB-C wired connectivity, and two-tone keycaps.",
+      "specs": [
+        {
+          "label": "Layout",
+          "value": "87-key Tenkeyless (TKL)"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Bluetooth 5.1 & USB Type-C wired"
+        },
+        {
+          "label": "OS Support",
+          "value": "macOS, Windows & Linux switch"
+        },
+        {
+          "label": "Keycaps",
+          "value": "Two-tone sculpted profile"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AKeychron_K8_Non-Backlight_Wireless_Mechanical_Keyboard_-_52772912798.jpg",
+        "reuseTerms": "CC BY 2.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Triple-green (CC BY 2.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "sennheiser-hd650",
+      "sku": "SHP-EL-104",
+      "name": "Sennheiser HD 650 Open-Back Headphones",
+      "brand": "Sennheiser",
+      "variant": "Titanium Silver · Studio Reference",
+      "category": "Electronics",
+      "pricePaise": 2899000,
+      "priceDisplayInr": 28990,
+      "stock": 6,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ASennheiser_HD650_headphones.jpg",
+      "cachedImagePath": "/catalog-images/sennheiser-hd650_0.jpg",
+      "androidAssetPath": "catalog/sennheiser-hd650_0.jpg",
+      "additionalImages": [],
+      "description": "Audiophile open-back dynamic headphones engineered for neutral tonal accuracy, breathable velour earpads, and fatigue-free listening sessions.",
+      "specs": [
+        {
+          "label": "Acoustic Design",
+          "value": "Open-back circumaural"
+        },
+        {
+          "label": "Ear Pads",
+          "value": "Replaceable velour cushions"
+        },
+        {
+          "label": "Cable",
+          "value": "Detachable dual-sided OFC copper"
+        },
+        {
+          "label": "Use Case",
+          "value": "Critical listening & home studio"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ASennheiser_HD650_headphones.jpg",
+        "reuseTerms": "CC BY-SA 3.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Lucasbosch (CC BY-SA 3.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "google-pixel-8",
+      "sku": "SHP-EL-105",
+      "name": "Google Pixel 8 5G Smartphone",
+      "brand": "Google",
+      "variant": "128 GB · Rose",
+      "category": "Electronics",
+      "pricePaise": 5499900,
+      "priceDisplayInr": 54999,
+      "stock": 8,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AGoogle_Pixel_8_Rose_rear.jpg",
+      "cachedImagePath": "/catalog-images/google-pixel-8_0.jpg",
+      "androidAssetPath": "catalog/google-pixel-8_0.jpg",
+      "additionalImages": [
+        {
+          "remoteUrl": "https://commons.wikimedia.org/wiki/File%3AGoogle_Pixel_8_Rose_front.jpg",
+          "backendPath": "/catalog-images/google-pixel-8_1.jpg",
+          "androidAssetPath": "catalog/google-pixel-8_1.jpg"
+        }
+      ],
+      "description": "Compact flagship 5G smartphone featuring an Actua OLED display, dual-camera aluminum visor bar, matte glass back, and multi-year OS security updates.",
+      "specs": [
+        {
+          "label": "Storage",
+          "value": "128 GB"
+        },
+        {
+          "label": "Network",
+          "value": "5G + Dual SIM (Nano + eSIM)"
+        },
+        {
+          "label": "Finish",
+          "value": "Satin aluminum frame & Gorilla Glass"
+        },
+        {
+          "label": "Port",
+          "value": "USB Type-C"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AGoogle_Pixel_8_Rose_rear.jpg",
+        "reuseTerms": "CC BY-SA 4.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: IXTA9839 (CC BY-SA 4.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "adidas-stan-smith",
+      "sku": "SHP-FA-202",
+      "name": "Adidas Stan Smith Leather Sneakers",
+      "brand": "Adidas",
+      "variant": "Cloud White / Core Black",
+      "category": "Fashion",
+      "pricePaise": 699900,
+      "priceDisplayInr": 6999,
+      "stock": 15,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AAdidas_Stan_Smith_wht-blk.jpg",
+      "cachedImagePath": "/catalog-images/adidas-stan-smith_0.jpg",
+      "androidAssetPath": "catalog/adidas-stan-smith_0.jpg",
+      "additionalImages": [],
+      "description": "Minimalist low-profile court sneakers defined by perforated 3-Stripes ventilation, stitched cupsole construction, and crisp contrast heel tab.",
+      "specs": [
+        {
+          "label": "Colorway",
+          "value": "White with black heel tab"
+        },
+        {
+          "label": "Sole",
+          "value": "Stitched rubber cupsole"
+        },
+        {
+          "label": "Ventilation",
+          "value": "Perforated 3-Stripes side panel"
+        },
+        {
+          "label": "Fit",
+          "value": "Regular court fit"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AAdidas_Stan_Smith_wht-blk.jpg",
+        "reuseTerms": "CC BY-SA 3.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Blunt. (CC BY-SA 3.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "classic-denim-jacket",
+      "sku": "SHP-FA-203",
+      "name": "Classic Indigo Trucker Denim Jacket",
+      "brand": "SHOPORA Essentials",
+      "variant": "Mid-Wash Indigo · 100% Cotton",
+      "category": "Fashion",
+      "pricePaise": 279900,
+      "priceDisplayInr": 2799,
+      "stock": 18,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AJean_jacket.jpg",
+      "cachedImagePath": "/catalog-images/classic-denim-jacket_0.jpg",
+      "androidAssetPath": "catalog/classic-denim-jacket_0.jpg",
+      "additionalImages": [],
+      "description": "Structured mid-wash cotton denim trucker jacket finished with metal shank buttons, twin chest flap pockets, and articulated sleeve seams.",
+      "specs": [
+        {
+          "label": "Fabric",
+          "value": "100% Cotton twill denim"
+        },
+        {
+          "label": "Closure",
+          "value": "Metal shank button front"
+        },
+        {
+          "label": "Pockets",
+          "value": "2 buttoned chest + 2 welt side pockets"
+        },
+        {
+          "label": "Wash",
+          "value": "Stone-rinsed indigo"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AJean_jacket.jpg",
+        "reuseTerms": "CC0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: NikosLikomitros (CC0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "classic-cotton-crew-tee",
+      "sku": "SHP-FA-204",
+      "name": "Classic Printed Cotton Crew T-Shirt",
+      "brand": "SHOPORA Essentials",
+      "variant": "Crisp White · Combed Cotton",
+      "category": "Fashion",
+      "pricePaise": 89900,
+      "priceDisplayInr": 899,
+      "stock": 35,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AT-Shirt_Wikipedia_white.jpg",
+      "cachedImagePath": "/catalog-images/classic-cotton-crew-tee_0.jpg",
+      "androidAssetPath": "catalog/classic-cotton-crew-tee_0.jpg",
+      "additionalImages": [],
+      "description": "Soft ring-spun combed cotton crew-neck T-shirt featuring a relaxed everyday fit, ribbed neckline, and monochrome front graphic print.",
+      "specs": [
+        {
+          "label": "Fabric",
+          "value": "100% Combed ring-spun cotton"
+        },
+        {
+          "label": "Neckline",
+          "value": "Ribbed crew neck"
+        },
+        {
+          "label": "Fit",
+          "value": "Relaxed regular fit"
+        },
+        {
+          "label": "Care",
+          "value": "Machine wash cold inside out"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AT-Shirt_Wikipedia_white.jpg",
+        "reuseTerms": "CC BY-SA 3.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Wikimedia Deutschland (CC BY-SA 3.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "bifold-leather-wallet",
+      "sku": "SHP-BA-304",
+      "name": "Handcrafted Bi-Fold Leather Wallet",
+      "brand": "Artisan Leatherworks",
+      "variant": "Black Textured Grain · Saddle Stitch",
+      "category": "Bags & Accessories",
+      "pricePaise": 149000,
+      "priceDisplayInr": 1490,
+      "stock": 19,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ALeather_bi-fold_wallet_by_Eugene_Pik_(2021)_04.jpg",
+      "cachedImagePath": "/catalog-images/bifold-leather-wallet_0.jpg",
+      "androidAssetPath": "catalog/bifold-leather-wallet_0.jpg",
+      "additionalImages": [
+        {
+          "remoteUrl": "https://commons.wikimedia.org/wiki/File%3ALeather_bi-fold_wallet_by_Eugene_Pik_(2021)_06.jpg",
+          "backendPath": "/catalog-images/bifold-leather-wallet_1.jpg",
+          "androidAssetPath": "catalog/bifold-leather-wallet_1.jpg"
+        }
+      ],
+      "description": "Slim full-grain leather bi-fold wallet featuring contrasting brown interior lining, hand-waxed saddle stitching, card slots, and full-length note sleeve.",
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Full-grain textured leather"
+        },
+        {
+          "label": "Construction",
+          "value": "Waxed thread saddle stitch"
+        },
+        {
+          "label": "Storage",
+          "value": "6 card slots + full note compartment"
+        },
+        {
+          "label": "Profile",
+          "value": "Slim front-pocket bi-fold"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ALeather_bi-fold_wallet_by_Eugene_Pik_(2021)_04.jpg",
+        "reuseTerms": "CC BY-SA 4.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Eugenepik (CC BY-SA 4.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "wm-mills-canvas-tote",
+      "sku": "SHP-BA-305",
+      "name": "Wm. J. Mills Heavy Canvas Boat Tote",
+      "brand": "Wm. J. Mills & Co.",
+      "variant": "Natural & Navy Stripe · Snap Top",
+      "category": "Bags & Accessories",
+      "pricePaise": 79900,
+      "priceDisplayInr": 799,
+      "stock": 28,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ACanvas_two-tone_tote_Navy_and_Natural7_(9038437258).jpg",
+      "cachedImagePath": "/catalog-images/wm-mills-canvas-tote_0.jpg",
+      "androidAssetPath": "catalog/wm-mills-canvas-tote_0.jpg",
+      "additionalImages": [],
+      "description": "Reinforced heavyweight cotton duck tote with contrast navy webbing handles, snap-top closure, and flat-bottom gusset built for laptops, books, and errands.",
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Heavyweight cotton duck canvas"
+        },
+        {
+          "label": "Handles",
+          "value": "Reinforced navy webbing straps"
+        },
+        {
+          "label": "Closure",
+          "value": "Metal snap-button top"
+        },
+        {
+          "label": "Care",
+          "value": "Spot clean with damp cloth"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ACanvas_two-tone_tote_Navy_and_Natural7_(9038437258).jpg",
+        "reuseTerms": "CC BY 2.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Tom Beatty (CC BY 2.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "braun-desk-clock",
+      "sku": "SHP-HL-402",
+      "name": "Braun Digital Travel Alarm Clock",
+      "brand": "Braun",
+      "variant": "Charcoal Matte · LCD Display",
+      "category": "Home & Living",
+      "pricePaise": 249900,
+      "priceDisplayInr": 2499,
+      "stock": 14,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ABraun_Funkwecker.jpg",
+      "cachedImagePath": "/catalog-images/braun-desk-clock_0.jpg",
+      "androidAssetPath": "catalog/braun-desk-clock_0.jpg",
+      "additionalImages": [],
+      "description": "Clean Dieter Rams-inspired bedside and travel clock featuring a crisp high-contrast LCD display, snooze touch zone, and compact matte casing.",
+      "specs": [
+        {
+          "label": "Display",
+          "value": "High-contrast digital LCD"
+        },
+        {
+          "label": "Movement",
+          "value": "Quartz digital alarm module"
+        },
+        {
+          "label": "Dimensions",
+          "value": "Compact bedside & travel footprint"
+        },
+        {
+          "label": "Finish",
+          "value": "Matte charcoal molded housing"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ABraun_Funkwecker.jpg",
+        "reuseTerms": "CC BY 4.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: joho345 (CC BY 4.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "orgel-table-lamp",
+      "sku": "SHP-HL-404",
+      "name": "ORGEL Textured Paper Table Lamp",
+      "brand": "IKEA",
+      "variant": "Warm Cream Shade · Brushed Steel Base",
+      "category": "Home & Living",
+      "pricePaise": 129900,
+      "priceDisplayInr": 1299,
+      "stock": 20,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AORGEL_table_lamp.jpg",
+      "cachedImagePath": "/catalog-images/orgel-table-lamp_0.jpg",
+      "androidAssetPath": "catalog/orgel-table-lamp_0.jpg",
+      "additionalImages": [],
+      "description": "Soft-diffused bedside and living-room ambient lamp combining a handmade textured rice-paper shade with a slim brushed-metal stem and square base.",
+      "specs": [
+        {
+          "label": "Shade",
+          "value": "Textured handmade paper diffuser"
+        },
+        {
+          "label": "Base & Stem",
+          "value": "Brushed steel finish"
+        },
+        {
+          "label": "Lighting Type",
+          "value": "Warm diffused ambient glow"
+        },
+        {
+          "label": "Switch",
+          "value": "Pull-cord & inline power cable"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AORGEL_table_lamp.jpg",
+        "reuseTerms": "CC BY-SA 4.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Zeitlupe (CC BY-SA 4.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "hornsea-ceramic-set",
+      "sku": "SHP-HL-405",
+      "name": "Hornsea Heirloom Ceramic Pot & Mug Set",
+      "brand": "Hornsea",
+      "variant": "Autumn Brown Geometric Glaze",
+      "category": "Home & Living",
+      "pricePaise": 94900,
+      "priceDisplayInr": 949,
+      "stock": 15,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3AHeirloom_range_coffee_pot_and_mug%2C_V%26A_London.jpg",
+      "cachedImagePath": "/catalog-images/hornsea-ceramic-set_0.jpg",
+      "androidAssetPath": "catalog/hornsea-ceramic-set_0.jpg",
+      "additionalImages": [],
+      "description": "Glazed earthenware coffee pot and matching mug finished in a classic mid-century geometric relief pattern for slow morning pours.",
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Glazed earthenware ceramic"
+        },
+        {
+          "label": "Set Includes",
+          "value": "1 Lidded pot + 1 matching mug"
+        },
+        {
+          "label": "Finish",
+          "value": "Embossed gloss mineral glaze"
+        },
+        {
+          "label": "Use",
+          "value": "Dining table & coffee bar display"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3AHeirloom_range_coffee_pot_and_mug%2C_V%26A_London.jpg",
+        "reuseTerms": "CC0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: 14GTR (CC0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "rco-badminton-racket",
+      "sku": "SHP-SF-502",
+      "name": "RCO Sport NB03 Badminton Racket Set",
+      "brand": "RCO Sport",
+      "variant": "Pre-Strung Frame + Feather Shuttle",
+      "category": "Sports & Fitness",
+      "pricePaise": 189000,
+      "priceDisplayInr": 1890,
+      "stock": 17,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ARachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
+      "cachedImagePath": "/catalog-images/rco-badminton-racket_0.jpg",
+      "androidAssetPath": "catalog/rco-badminton-racket_0.jpg",
+      "additionalImages": [],
+      "description": "Balanced alloy-graphite badminton racket paired with a natural feather shuttlecock for backyard rallies and indoor court doubles play.",
+      "specs": [
+        {
+          "label": "Frame",
+          "value": "Lightweight twin-cone shaft"
+        },
+        {
+          "label": "Included",
+          "value": "Pre-strung racket & feather shuttle"
+        },
+        {
+          "label": "Grip",
+          "value": "Cushioned non-slip wrap"
+        },
+        {
+          "label": "Play Style",
+          "value": "All-round recreational & club play"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ARachet%C4%83_de_badminton_%C5%9Fi_flutura%C5%9F.jpg",
+        "reuseTerms": "CC BY-SA 4.0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Vladimir Maftei, http://www.enciclopedie.info/ (CC BY-SA 4.0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "cotton-yoga-mat",
+      "sku": "SHP-SF-503",
+      "name": "Woven Cotton & Grip Yoga Mat",
+      "brand": "Prana Studio",
+      "variant": "183 × 61 cm · Natural Folded",
+      "category": "Sports & Fitness",
+      "pricePaise": 129900,
+      "priceDisplayInr": 1299,
+      "stock": 24,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ACotton_Yoga_Mats.png",
+      "cachedImagePath": "/catalog-images/cotton-yoga-mat_0.png",
+      "androidAssetPath": "catalog/cotton-yoga-mat_0.png",
+      "additionalImages": [],
+      "description": "Breathable woven cotton practice mat with natural texture for floor stability, stretching, pranayama, and compact roll-up storage.",
+      "specs": [
+        {
+          "label": "Material",
+          "value": "100% Heavy woven cotton"
+        },
+        {
+          "label": "Dimensions",
+          "value": "183 cm × 61 cm"
+        },
+        {
+          "label": "Texture",
+          "value": "Ridged high-traction weave"
+        },
+        {
+          "label": "Care",
+          "value": "Gentle hand wash & air dry"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ACotton_Yoga_Mats.png",
+        "reuseTerms": "CC0",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Sha89sha (CC0) via Wikimedia Commons"
+      }
+    },
+    {
+      "id": "spalding-basketball",
+      "sku": "SHP-SF-504",
+      "name": "Spalding Official Street Basketball",
+      "brand": "Spalding",
+      "variant": "Size 7 · Deep Channel Composite",
+      "category": "Sports & Fitness",
+      "pricePaise": 159900,
+      "priceDisplayInr": 1599,
+      "stock": 16,
+      "available": true,
+      "imageUrl": "https://commons.wikimedia.org/wiki/File%3ASpalding_basketball.jpg",
+      "cachedImagePath": "/catalog-images/spalding-basketball_0.jpg",
+      "androidAssetPath": "catalog/spalding-basketball_0.jpg",
+      "additionalImages": [],
+      "description": "Regulation Size 7 indoor-outdoor basketball built with pebbled composite grip and deep channels for confident ball handling and shooting control.",
+      "specs": [
+        {
+          "label": "Size",
+          "value": "Official Size 7 (29.5\")"
+        },
+        {
+          "label": "Cover",
+          "value": "Pebbled high-grip composite"
+        },
+        {
+          "label": "Channels",
+          "value": "Wide deep-seam grooves"
+        },
+        {
+          "label": "Court Type",
+          "value": "Outdoor concrete & indoor wood"
+        }
+      ],
+      "provenance": {
+        "productSource": "SHOPORA Curated General Merchandise Catalog",
+        "imageSource": "https://commons.wikimedia.org/wiki/File%3ASpalding_basketball.jpg",
+        "reuseTerms": "Public domain",
+        "priceSource": "SHOPORA demo selling price (simulated checkout)",
+        "priceObservedDate": "2026-12-03",
+        "priceNote": "Indicative INR demo price for simulated SHOPORA checkout.",
+        "dateChecked": "2026-12-03",
+        "attributionRequired": true,
+        "attributionText": "Photo: Hatmatbbat10 (Public domain) via Wikimedia Commons"
+      }
+    }
+  ]
+}
